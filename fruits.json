@@ -1,0 +1,64 @@
+{
+    "fruits":[
+       {
+         "id":1,
+        "image" : "img/apple.jpg",
+        "fruitName": "Apple",
+        "price": 10
+       },
+        {
+         "id":2,
+        "image" : "img/grape.jpg",
+        "fruitName": "Grape",
+        "price": 15
+       },
+        {
+         "id":3,
+        "image" : "img/duren.jpg",
+        "fruitName": "Duren",
+        "price": 25
+       },
+        {
+         "id":4,
+        "image" : "img/pineapple.jpg",
+        "fruitName": "Pineapple",
+        "price": 12
+       },
+        {
+         "id":5,
+        "image" : "img/longan.jpg",
+        "fruitName": "Longan",
+        "price": 16
+       },
+        {
+         "id":6,
+        "image" : "img/mixfruit.jpg",
+        "fruitName": "Mix Fruit",
+        "price": 8
+       },
+        {
+         "id":7,
+        "image" : "img/watermelon.jpg",
+        "fruitName": "WaterMelon",
+        "price": 23
+       },
+        {
+         "id":8,
+        "image" : "img/palmfruit.jpg",
+        "fruitName": "Palm Fruit",
+        "price": 12
+       },
+        {
+         "id":9,
+        "image" : "img/knor.jpg",
+        "fruitName": "Jackfruit",
+        "price": 9.80
+       },
+        {
+         "id":10,
+        "image" : "img/rambutan.jpg",
+        "fruitName": "Rambutan",
+        "price": 14.99
+       }
+    ]
+}
